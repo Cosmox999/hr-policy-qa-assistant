@@ -1,0 +1,8 @@
+# Phase 1 (core)
+sentence-transformers>=2.2.0
+numpy>=1.24
+groq>=0.11.0
+python-dotenv>=1.0.0
+
+# Phase 2E (optional web UI) — install only if you want the Streamlit front-end
+streamlit>=1.30.0

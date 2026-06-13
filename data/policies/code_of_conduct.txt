@@ -1,0 +1,47 @@
+CODE OF CONDUCT
+Acme Corp — People & Culture | Effective: January 2025 | Version 4.0
+
+1. PURPOSE
+The Code of Conduct sets out the standards of behaviour expected of every Acme
+Corp employee, contractor, and intern. It exists to protect a safe, respectful,
+and ethical workplace. All employees must read and acknowledge this code annually.
+
+2. PROFESSIONAL CONDUCT
+2.1 Treat colleagues, clients, and partners with respect, honesty, and fairness.
+2.2 Maintain a workplace free from discrimination based on gender, race,
+religion, age, disability, sexual orientation, or any other protected
+characteristic.
+2.3 Use company resources, including time, equipment, and data, responsibly and
+primarily for legitimate business purposes.
+
+3. ANTI-HARASSMENT
+3.1 Acme has zero tolerance for harassment, bullying, or intimidation in any
+form, whether verbal, physical, written, or online.
+3.2 Sexual harassment, including unwelcome advances, comments, or the sharing of
+inappropriate material, is strictly prohibited.
+3.3 Harassment outside the office (work events, business travel, online channels)
+is treated with the same seriousness as conduct on company premises.
+
+4. CONFLICT OF INTEREST
+4.1 Employees must avoid situations where personal interests conflict, or appear
+to conflict, with the interests of Acme Corp.
+4.2 Outside employment, financial interests in competitors or suppliers, and
+hiring of close relatives must be disclosed to HR in writing.
+4.3 Gifts or hospitality from clients or vendors above a nominal value of $50
+must be declared and may not be accepted if they could influence business
+decisions.
+
+5. CONFIDENTIALITY AND DATA
+5.1 Confidential company, client, and employee information must not be disclosed
+to unauthorized parties, during or after employment.
+5.2 Personal data must be handled in line with the company's data privacy policy.
+
+6. REPORTING AND ESCALATION
+6.1 Employees who experience or witness a breach of this code should report it to
+their manager, the People team, or the confidential ethics line
+(ethics@acme.internal).
+6.2 Reports may be made anonymously and will be handled discreetly.
+6.3 Acme prohibits retaliation against anyone who raises a concern in good faith.
+Substantiated breaches may result in disciplinary action up to termination.
+
+For guidance, contact the People team at people@acme.internal.

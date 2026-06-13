@@ -1,0 +1,45 @@
+WORK FROM HOME & REMOTE WORK POLICY
+Acme Corp — People & Culture | Effective: January 2025 | Version 1.4
+
+1. PURPOSE
+This policy outlines eligibility, expectations, and equipment provisions for
+remote and hybrid work at Acme Corp. Our goal is to balance flexibility with
+collaboration and team productivity.
+
+2. ELIGIBILITY
+2.1 Employees who have completed their 3-month probation period are eligible for
+hybrid work.
+2.2 Roles that require on-site presence (e.g., facilities, lab, front-desk) are
+designated on-site and are not eligible for remote work.
+2.3 Eligibility for fully remote work is granted case-by-case and requires
+approval from both the reporting manager and the department head.
+
+3. HYBRID SCHEDULE
+3.1 The standard hybrid schedule is 3 days in office and 2 days remote per week.
+3.2 Teams must maintain at least 2 common in-office days (Tuesday and Thursday)
+to support collaboration.
+3.3 Employees should coordinate their remote days with their manager and update
+the shared team calendar by end of day Friday for the following week.
+
+4. CORE HOURS AND AVAILABILITY
+4.1 Regardless of location, employees must be available during core hours of
+10:00 AM to 4:00 PM local time.
+4.2 Employees working remotely are expected to be reachable on approved
+collaboration tools (Slack, email, video calls) during working hours.
+
+5. EQUIPMENT AND SETUP
+5.1 Acme provides a company laptop to all employees. Remote-eligible employees
+may request one additional monitor and an ergonomic accessory bundle.
+5.2 A one-time home-office stipend of $300 is available to employees approved for
+fully remote work, claimable through the reimbursements portal.
+5.3 Employees are responsible for maintaining a reliable internet connection. A
+monthly internet allowance of $25 applies to fully remote employees only.
+
+6. SECURITY AND DATA
+6.1 Remote work must be performed on company-provided devices using the
+corporate VPN.
+6.2 Company data must not be stored on personal devices or cloud accounts.
+
+7. REVIEW
+Hybrid and remote arrangements are reviewed every 6 months and may be adjusted
+based on business needs. Contact people@acme.internal for clarifications.

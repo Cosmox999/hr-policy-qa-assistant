@@ -1,0 +1,47 @@
+LEAVE POLICY
+Acme Corp — People & Culture | Effective: January 2025 | Version 2.1
+
+1. PURPOSE AND SCOPE
+This policy defines the types of leave available to all full-time and part-time
+employees of Acme Corp, the process for applying, and the rules governing
+accrual and carry-forward. It applies to all permanent employees from their date
+of joining.
+
+2. ANNUAL LEAVE (PAID TIME OFF)
+2.1 Full-time employees are entitled to 24 days of paid annual leave per calendar
+year, accrued at 2 days per completed month of service.
+2.2 Part-time employees accrue annual leave on a pro-rata basis according to
+their contracted hours.
+2.3 Annual leave must be requested at least 5 working days in advance for
+periods of 3 days or more. Shorter requests are at manager discretion.
+
+3. SICK LEAVE
+3.1 Employees are entitled to 12 days of paid sick leave per calendar year.
+3.2 A medical certificate is required for any sick leave of 3 or more consecutive
+working days.
+3.3 Unused sick leave does not carry forward and is not encashable.
+
+4. LEAVE APPLICATION PROCESS
+4.1 All leave must be applied through the HR portal (people.acme.internal) under
+"My Leave."
+4.2 Requests are routed to your reporting manager for approval. Managers are
+expected to respond within 2 working days.
+4.3 For emergencies, employees may notify their manager directly and record the
+leave in the portal within 48 hours of returning.
+
+5. CARRY-FORWARD AND ENCASHMENT
+5.1 A maximum of 10 unused annual leave days may be carried forward into the
+next calendar year.
+5.2 Carried-forward leave must be used by 31 March of the following year, after
+which it lapses.
+5.3 On resignation, up to 15 days of accrued, unused annual leave will be
+encashed at the basic salary rate. Sick leave is not encashable.
+
+6. OTHER LEAVE
+6.1 Maternity leave: 26 weeks of paid leave. Paternity leave: 4 weeks of paid
+leave, to be taken within 6 months of the child's birth.
+6.2 Bereavement leave: up to 5 days for an immediate family member.
+6.3 Unpaid leave may be granted at management discretion for exceptional
+circumstances.
+
+For questions not covered here, contact people@acme.internal.
