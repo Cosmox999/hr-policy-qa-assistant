@@ -53,10 +53,11 @@ def load_and_chunk(policies_dir=config.POLICIES_DIR):
         filename = os.path.basename(path)
         with open(path, "r", encoding="utf-8") as f:
             content = f.read()
-        for chunk in chunk_text(content):
+        chunks = chunk_text(content)
+        for chunk in chunks:
             texts.append(chunk)
             sources.append(filename)
-        print(f"  - {filename}: {len(chunk_text(content))} chunks")
+        print(f"  - {filename}: {len(chunks)} chunks")
     return texts, sources
 
 
